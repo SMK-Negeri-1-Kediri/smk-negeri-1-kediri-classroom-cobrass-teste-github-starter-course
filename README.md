@@ -1,3 +1,17 @@
+# GitHub Starter Course — SMK Negeri 1 Kediri (GitHub Classroom)
+
+Repo tugas GitHub Classroom organisasi SMK-Negeri-1-Kediri, dibuat dari template
+`SMK-Negeri-1-Kediri/github-starter-course`. Isi di bawah garis ini adalah materi
+kursus "The Basics of GitHub" bawaan template (bahasa Inggris), bukan karya siswa.
+
+- Status terverifikasi saat audit 2026-12-29: belum ada commit karya siswa;
+  riwayat hanya commit awal GitHub Classroom dan commit CI Woodpecker.
+- Cara memakai: baca materi di bawah, lalu kerjakan langkah pada bagian
+  "Optional next steps" (mis. file refleksi Markdown dan pull request ke guru).
+- Lisensi: belum ditetapkan — materi kursus adalah milik pihak ketiga, lihat issue audit.
+
+---
+
 # :wave: The Basics of GitHub 
 
 ## 🤓 Course overview and learning outcomes 
@@ -102,6 +116,6 @@ You can check out the GitHub Explore website [at github.com/explore](https://git
 * [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
 * [How to use GitHub branches](https://www.youtube.com/watch?v=H5GJfcp3p4Q&feature=youtu.be)
 * [Interactive Git training materials](https://githubtraining.github.io/training-manual/#/01_getting_ready_for_class)
-* [GitHub's Learning Lab](https://lab.github.com/)
+* [GitHub Skills](https://skills.github.com/) (pengganti GitHub Learning Lab yang sudah pensiun)
 * [Education community forum](https://education.github.community/)
 * [GitHub community forum](https://github.community/)

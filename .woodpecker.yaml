@@ -1,6 +1,11 @@
 steps:
-  - name: smoke
+  - name: check-docs
     image: alpine:3.20
     commands:
-      - echo "local CI smoke ok"
+      - test -s README.md
+      - test -s AGENTS.md
+      - test -s CONTRIBUTING.md
+      - test -s .gitignore
+      - grep -q "SMK Negeri 1 Kediri" README.md
+      - grep -q "Optional next steps" README.md
       - ls -la
