@@ -5,7 +5,19 @@ steps:
       - test -s README.md
       - test -s AGENTS.md
       - test -s CONTRIBUTING.md
+      - test -s SECURITY.md
+      - test -s SUPPORT.md
       - test -s .gitignore
+      - test -s .editorconfig
+      - test -s .gitattributes
+      - test -s .github/ISSUE_TEMPLATE/config.yml
+      - test -s .github/ISSUE_TEMPLATE/audit.md
+      - test -s .github/ISSUE_TEMPLATE/bug.md
+      - test -s .github/ISSUE_TEMPLATE/fitur.md
+      - test -s .github/ISSUE_TEMPLATE/pertanyaan.md
       - grep -q "SMK Negeri 1 Kediri" README.md
       - grep -q "Optional next steps" README.md
+      - grep -q "Glosarium singkat" README.md
+      - "! grep -q guides.github.com README.md"
+      - "! grep -q lab.github.com README.md"
       - ls -la

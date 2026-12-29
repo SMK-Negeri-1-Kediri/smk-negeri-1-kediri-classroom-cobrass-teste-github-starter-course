@@ -1,14 +1,52 @@
 # GitHub Starter Course — SMK Negeri 1 Kediri (GitHub Classroom)
 
 Repo tugas GitHub Classroom organisasi SMK-Negeri-1-Kediri, dibuat dari template
-`SMK-Negeri-1-Kediri/github-starter-course`. Isi di bawah garis ini adalah materi
+`SMK-Negeri-1-Kediri/github-starter-course`. Isi di bawah garis pemisah adalah materi
 kursus "The Basics of GitHub" bawaan template (bahasa Inggris), bukan karya siswa.
+README ini sumber materi resmi repo; branch pengerjaan adalah `main` (branch
+`first-draft-content` bukan branch pengerjaan, lihat issue audit).
 
-- Status terverifikasi saat audit 2026-12-29: belum ada commit karya siswa;
-  riwayat hanya commit awal GitHub Classroom dan commit CI Woodpecker.
-- Cara memakai: baca materi di bawah, lalu kerjakan langkah pada bagian
-  "Optional next steps" (mis. file refleksi Markdown dan pull request ke guru).
+- Status: belum terverifikasi ada karya siswa di repo ini; konteks kelas/status
+  tugas final menunggu pengelola (lihat issue audit).
 - Lisensi: belum ditetapkan — materi kursus adalah milik pihak ketiga, lihat issue audit.
+
+## Peta belajar (Bahasa Indonesia)
+
+1. Baca materi "The Basics of GitHub" di bawah garis pemisah.
+2. Pahami glosarium di bawah, lalu kerjakan checklist penyelesaian.
+3. Sumber tambahan ada di bagian "Resources" materi; tautan forum komunitas
+   pendidikan dan komunitas GitHub di sana terverifikasi hidup 2026-12-29.
+
+## Checklist penyelesaian (usulan, guru dapat mengubah)
+
+- [ ] Buat branch dari `main` (bisa lewat web UI GitHub, instalasi Git lokal
+      tidak wajib untuk tugas dasar ini).
+- [ ] Buat file refleksi Markdown (contoh nama `refleksi.md` bila guru tidak
+      menentukan nama lain) berisi: yang dipelajari, yang masih membingungkan,
+      dan satu contoh tindakan Git/GitHub yang sudah dicoba.
+- [ ] Commit file refleksi dengan pesan jelas, lalu buka pull request ke `main`
+      dan sebutkan guru/reviewer tujuan sesuai arahan kelas.
+- [ ] Tunggu review; perbaiki bila diminta. Profile README dan repo latihan baru
+      pada "Optional next steps" bersifat pengayaan, bukan syarat di checklist ini.
+
+> Privasi: jangan cantumkan NIS, nilai, kontak, alamat, jadwal pribadi, token,
+> atau kata sandi di refleksi, profile README, issue, maupun repo latihan.
+> Lihat `CONTRIBUTING.md` dan `SECURITY.md`. Untuk repo latihan, pilih privat
+> bila isinya belum siap publik.
+
+## Glosarium singkat
+
+| Istilah | Arti praktis |
+| --- | --- |
+| Repository (repo) | Folder proyek di GitHub beserta riwayat perubahannya. |
+| Clone | Menyalin repo ke komputer sendiri. |
+| Commit | Menyimpan checkpoint perubahan dengan pesan. |
+| Push | Mengirim commit lokal ke GitHub. |
+| Branch | Jalur pengerjaan terpisah dari `main`. |
+| Fork | Salinan repo milik orang/organisasi lain ke akun sendiri. |
+| Pull request (PR) | Usulan menggabungkan branch, untuk ditinjau guru/reviewer. |
+| Issue | Catatan tugas/bug/usulan yang bisa dilacak. |
+| README | Dokumen penjelasan utama repo. |
 
 ---
 
@@ -79,7 +117,7 @@ To learn more about your user profile and adding and updating your profile READM
 
 ### Using markdown on GitHub 
 
-You might have noticed already, but you can add some fun styling to your issues, pull requests, and files. ["Markdown"](https://guides.github.com/features/mastering-markdown/) is an easy way to style your issues, pull requests, and files with some simple syntax. This can be helpful to organize your information and make it easier for others to read. You can also drop in gifs and images to help convey your point!
+You might have noticed already, but you can add some fun styling to your issues, pull requests, and files. ["Markdown"](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) is an easy way to style your issues, pull requests, and files with some simple syntax. This can be helpful to organize your information and make it easier for others to read. You can also drop in gifs and images to help convey your point!
 To learn more about using GitHub’s flavor of markdown, read ["Basic Writing and Formatting Syntax"](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax). 
 
 ### Engaging with the GitHub community
@@ -113,7 +151,7 @@ You can check out the GitHub Explore website [at github.com/explore](https://git
 ## 📚  Resources 
 * [A short video explaining what GitHub is](https://www.youtube.com/watch?v=w3jLJU7DT5E&feature=youtu.be) 
 * [Git and GitHub learning resources](https://docs.github.com/en/github/getting-started-with-github/git-and-github-learning-resources) 
-* [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
+* [Understanding the GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow)
 * [How to use GitHub branches](https://www.youtube.com/watch?v=H5GJfcp3p4Q&feature=youtu.be)
 * [Interactive Git training materials](https://githubtraining.github.io/training-manual/#/01_getting_ready_for_class)
 * [GitHub Skills](https://skills.github.com/) (pengganti GitHub Learning Lab yang sudah pensiun)
