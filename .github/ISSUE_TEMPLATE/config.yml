@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Situs resmi sekolah
+    url: https://smkn1kediri.sch.id/
+    about: Pertanyaan tugas lewat template Pertanyaan kelas; laporan secret/data pribadi jangan lewat issue publik, ikuti SECURITY.md dan kanal resmi sekolah.

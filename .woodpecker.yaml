@@ -1,23 +1,13 @@
+when:
+  event: [push, pull_request]
+
 steps:
   - name: check-docs
     image: alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
     commands:
-      - test -s README.md
-      - test -s AGENTS.md
-      - test -s CONTRIBUTING.md
-      - test -s SECURITY.md
-      - test -s SUPPORT.md
-      - test -s .gitignore
-      - test -s .editorconfig
-      - test -s .gitattributes
-      - test -s .github/ISSUE_TEMPLATE/config.yml
-      - test -s .github/ISSUE_TEMPLATE/audit.md
-      - test -s .github/ISSUE_TEMPLATE/bug.md
-      - test -s .github/ISSUE_TEMPLATE/fitur.md
-      - test -s .github/ISSUE_TEMPLATE/pertanyaan.md
-      - grep -q "SMK Negeri 1 Kediri" README.md
-      - grep -q "Optional next steps" README.md
-      - grep -q "Glosarium singkat" README.md
-      - "! grep -q guides.github.com README.md"
-      - "! grep -q lab.github.com README.md"
-      - ls -la
+      - sh scripts/check-docs.sh
+  - name: check-links
+    image: alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
+    failure: ignore
+    commands:
+      - sh scripts/check-links.sh

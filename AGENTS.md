@@ -14,3 +14,9 @@ Repo tugas GitHub Classroom SMK Negeri 1 Kediri (template
 - CI hanya Woodpecker (`ci.dijoki.in`, `.woodpecker.yaml`); jangan menambah
   workflow GitHub Actions.
 - Issue wajib berbukti: path file + nomor baris, output perintah, atau tautan.
+- Pemeriksaan dokumen: `sh scripts/check-docs.sh` (gerbang CI) dan
+  `sh scripts/check-links.sh` (cek hidup tautan eksternal, butuh
+  jaringan, bukan gerbang); peninjauan berkala CI/tata kelola ada di
+  `docs/peninjauan-ci.md`. Branch pengerjaan hanya `main`; branch
+  yatim `first-draft-content` jangan dipakai/dihapus tanpa keputusan
+  pengelola.
